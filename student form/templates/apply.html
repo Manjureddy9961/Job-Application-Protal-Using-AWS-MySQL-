@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply Job</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+<h2>Job Application Form</h2>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <input type="text" name="fullname" placeholder="Full Name" required><br><br>
+
+    <input type="email" name="email" placeholder="Email" required><br><br>
+
+    <input type="text" name="mobile" placeholder="Mobile Number" required><br><br>
+
+    <input type="text" name="qualification" placeholder="Qualification" required><br><br>
+
+    <input type="text" name="skills" placeholder="Skills" required><br><br>
+
+    <input type="text" name="experience" placeholder="Experience" required><br><br>
+
+    Resume:
+    <input type="file" name="resume" accept=".pdf" required><br><br>
+
+    <button type="submit">
+        Submit Application
+    </button>
+
+</form>
+</div>
+</body>
+</html>
